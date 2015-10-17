@@ -4,13 +4,25 @@ Libraries ... the most important tool of a programmer
 
 http://www.raywenderlich.com/21987/top-10-most-useful-ios-libraries-to-know-and-love
 
-Three (3) 
+Check this often:
+http://ios.devtools.me/
 
-## 1) CocoaPods. 
+Four (4) methods.
+
+## 1) Git Submodules
+
+
+## 3) CocoaPods
+
+
+## 4) Native
 
 
 
-2) 
+## 2) Carthage
+
+https://realm.io/news/swift-dependency-management-with-carthage/
+
 Carthage is intended to be the simplest way to add frameworks to your Cocoa application.
 
 The basic workflow looks something like this:
@@ -24,6 +36,10 @@ The basic workflow looks something like this:
 ### Difference to CocoaPods
 Ultimately, we created Carthage because we wanted the simplest tool possible—a dependency manager that gets the job done without taking over the responsibility of Xcode, and without creating extra work for framework authors. CocoaPods offers many amazing features that Carthage will never have, at the expense of additional complexity.
 
+Example :+1: 
+https://github.com/Alamofire/Alamofire
 
-
-3) Native
+Nike
+Portland, OR
+christian.noon@gmail.com
+Joined on Dec 17, 2009
