@@ -7,19 +7,21 @@ http://www.raywenderlich.com/21987/top-10-most-useful-ios-libraries-to-know-and-
 Check this often:
 http://ios.devtools.me/
 
-Four (4) methods.
+Three (3) methods.
 
-## 1) Git Submodules
+## 1) CocoaPods
+CocoaPods is the dependency manager for Swift and Objective-C Cocoa projects. It has almost ten thousand libraries and can help you scale your projects elegantly. It is the most effective way to manage dependencies similar to Ruby Gems in approach.
+There is a hilarious youtube video by Google Developers explaining why you must use CocoaPods in your projects.
 
+Oldest and most used ... so not covered ... LOL
 
-## 3) CocoaPods
+## 2) Git Submodules (Native)
+You can also use git submodules to organize your dependencies as sub repos in your project. The advantage submodules have over Cocoapods is that submodules are sub-repos — not only does this mean that git and git GUIs implicitly recognize them and more and more support easily working with them, it also means that your dependencies stay connected the wonderful world their git repos, Cocoapods or not, reside in.
+The problem with git submodules is this: your project doesn’t have the source for code you depend on. It only has a reference to the submodule’s repository. And most of the time you don’t even control that repository.
 
+Does not track dependency of dependencies.
 
-## 4) Native
-
-
-
-## 2) Carthage
+## 3) Carthage
 
 https://realm.io/news/swift-dependency-management-with-carthage/
 
