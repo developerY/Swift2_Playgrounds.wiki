@@ -2,7 +2,10 @@ Welcome to the Swift2_Playgrounds wiki!
 
 Libraries ... the most important tool of a programmer
 
+Need to find Swift versions:
 http://www.raywenderlich.com/21987/top-10-most-useful-ios-libraries-to-know-and-love
+
+https://medium.com/ios-os-x-development/things-i-wish-i-had-known-before-starting-ios-development-part-2-d696eec65866
 
 Check this often:
 http://ios.devtools.me/
