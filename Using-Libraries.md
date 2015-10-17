@@ -48,7 +48,7 @@ http://siki.io/using-carthage/
 Example of using all three methods with the same library  :+1: 
 
 https://github.com/Alamofire/Alamofire
-
+___
 Nike
 Portland, OR
 christian.noon@gmail.com
