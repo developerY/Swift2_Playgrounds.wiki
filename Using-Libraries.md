@@ -43,7 +43,8 @@ The basic workflow looks something like this:
 
 Ultimately, we created Carthage because we wanted the simplest tool possible—a dependency manager that gets the job done without taking over the responsibility of Xcode, and without creating extra work for framework authors. CocoaPods offers many amazing features that Carthage will never have, at the expense of additional complexity.
 
-Example :+1: 
+Example of using all three methods with the same library  :+1: 
+
 https://github.com/Alamofire/Alamofire
 
 Nike
